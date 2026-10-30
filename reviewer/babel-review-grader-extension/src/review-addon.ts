@@ -35,9 +35,9 @@ export function registerReviewAddon(): () => void {
         reply({ ok: true }); return;
       }
       if (message.operation !== 'prepare' && message.operation !== 'apply') return;
-      if (typeof message.runId !== 'string' || !message.runId) throw new Error('Missing Magic Review run identity.');
+      if (typeof message.runId !== 'string' || !message.runId) throw new Error('Something went wrong. Run Magic Review again.');
       validateSnapshot(message.input);
-      if (!getWritableForm()) throw new Error('Open the writable feedback form for this review first.');
+      if (!getWritableForm()) throw new Error('Open the feedback form for this review first.');
       if (message.operation === 'prepare') {
         cancel();
         const prepared: Run = { id: message.runId, route: window.location.href, requestId: crypto.randomUUID(), snapshot: message.input };
@@ -49,12 +49,12 @@ export function registerReviewAddon(): () => void {
       } else {
         const prepared = run;
         if (!prepared || prepared.id !== message.runId || !prepared.result || !sameSnapshot(prepared.snapshot, message.input)) {
-          throw new Error('Prepared grades no longer match this review. Run Magic Review again.');
+          throw new Error('Grades no longer match this review. Run Magic Review again.');
         }
         assertCurrent(prepared);
         const live = await getSnapshot();
         assertCurrent(prepared);
-        if (!sameSnapshot(prepared.snapshot, live)) throw new Error('The transcript changed since grading. Run Magic Review again.');
+        if (!sameSnapshot(prepared.snapshot, live)) throw new Error('The transcript changed. Run Magic Review again.');
         await applyGrades(prepared.result.grades, () => current(prepared));
         assertCurrent(prepared);
         run = null;

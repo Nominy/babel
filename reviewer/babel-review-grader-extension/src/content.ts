@@ -46,7 +46,7 @@ function renderGrades(grades: Grade[]) {
     const card = c('card');
     const label = c('label', { text: category });
     const select = c('select', { attrs: { 'aria-label': `${category} grade` } }) as HTMLSelectElement;
-    for (const [value, text] of [['1', '1 · Isolated or no issues'], ['2', '2 · Repeated issues'], ['3', '3 · Systemic issues']]) {
+    for (const [value, text] of [['1', '1 · Few or no issues'], ['2', '2 · Repeated issues'], ['3', '3 · Systemic issues']]) {
       const option = document.createElement('option'); option.value = value; option.textContent = text; select.append(option);
     }
     select.value = String(grade.score);
@@ -55,7 +55,7 @@ function renderGrades(grades: Grade[]) {
     card.append(label, c('hint', { text: grade.note }));
     if (grade.evidence?.samples?.length) {
       const details = c('details');
-      details.append(c('summary', { text: `Evidence · ${grade.evidence.count} correction${grade.evidence.count === 1 ? '' : 's'}` }));
+      details.append(c('summary', { text: `Examples · ${grade.evidence.count} correction${grade.evidence.count === 1 ? '' : 's'}` }));
       for (const sample of grade.evidence.samples) {
         const evidence = c('body');
         evidence.append(c('hint', { text: sample.note }));
@@ -74,24 +74,24 @@ async function generateGrades() {
   const currentRevision = ++revision;
   const currentRoute = window.location.href;
   result = null; snapshot = null; cards.replaceChildren(); setBusy(true);
-  message('Reading the original and current transcript…');
+  message('Reading transcripts…');
   try {
     await requestHelper('ping');
     const captured = await getSnapshot();
     if (revision !== currentRevision || window.location.href !== currentRoute || !dialog?.open) return;
     snapshot = captured;
-    message('Generating five category grades…');
+    message('Grading…');
     activeRequest = crypto.randomUUID();
     const response = await requestHelper('grade', { reviewActionId: captured.reviewActionId, original: captured.original, current: captured.current }, activeRequest);
     if (revision !== currentRevision || window.location.href !== currentRoute || !dialog?.open) return;
-    if (!response?.ok) throw new Error(response?.error || 'The grader did not return a result.');
+    if (!response?.ok) throw new Error(response?.error || 'No grades came back. Try again.');
     validateResult(response.result, captured);
     const live = await getSnapshot();
     if (revision !== currentRevision || window.location.href !== currentRoute || !dialog?.open) return;
-    if (!sameSnapshot(captured, live)) throw new Error('The transcript changed since grading. Generate new grades before applying.');
+    if (!sameSnapshot(captured, live)) throw new Error('The transcript changed. Generate grades again.');
     result = response.result;
     renderGrades(result!.grades);
-    message('Review the suggested grades. You can adjust any score before applying.');
+    message('Check the grades. Adjust any before applying.');
     generate.textContent = 'Regenerate';
   } catch (error) {
     if (revision === currentRevision && dialog?.open) message(error instanceof Error ? error.message : String(error), true);
@@ -106,18 +106,18 @@ async function applyResult() {
   const expectedSnapshot = snapshot;
   const currentRoute = window.location.href;
   const grades = result.grades.map(({ category, score }) => ({ category, score }));
-  setBusy(true); message('Checking that this review has not changed…');
+  setBusy(true); message('Checking the review…');
   try {
     const current = await getSnapshot();
     if (revision !== currentRevision || !dialog?.open) return;
     if (currentRoute !== window.location.href || !sameSnapshot(expectedSnapshot, current)) {
       result = null; snapshot = null; cards.replaceChildren();
-      throw new Error('The transcript changed since grading. Generate new grades before applying.');
+      throw new Error('The transcript changed. Generate grades again.');
     }
     await applyGrades(grades, () => revision === currentRevision && window.location.href === currentRoute);
     if (revision !== currentRevision || !dialog?.open) return;
     result = null;
-    message('Grades applied. Your feedback notes are unchanged. Review and submit in Babel when ready.');
+    message('Grades applied. Your notes are untouched. Submit in Babel when ready.');
   } catch (error) {
     if (revision === currentRevision && dialog?.open) message(error instanceof Error ? error.message : String(error), true);
   } finally { if (revision === currentRevision && dialog?.open) setBusy(false); }
@@ -134,7 +134,7 @@ function open() {
   dialog.style.overflow = 'auto';
   const title = c('title', { text: 'Babel Review Grader', attrs: { id: 'babel-review-grader-title' } });
   const closeButton = c('button', { text: 'Close' }); closeButton.addEventListener('click', close);
-  status = c('status', { text: 'Generate grades from the changes between the original and reviewed transcript. 1 is best; 3 indicates systemic issues.', attrs: { role: 'status', 'aria-live': 'polite' } });
+  status = c('status', { text: 'Grades compare the original and reviewed transcript. 1 is best.', attrs: { role: 'status', 'aria-live': 'polite' } });
   progress = c('progress', { attrs: { 'data-indeterminate': 'true', 'aria-label': 'Working' }, children: [c('progress-fill')] });
   progress.hidden = true;
   cards = c('stack');
@@ -147,18 +147,18 @@ function open() {
     const actionId = snapshot.reviewActionId;
     const currentRevision = revision;
     apply.disabled = true;
-    message('Checking that this is the same review…');
+    message('Checking the review…');
     void getSnapshot().then(current => {
       if (revision !== currentRevision || result !== retained || !dialog?.open) return;
       if (current.reviewActionId !== actionId) {
         result = null; snapshot = null;
-        message('The review changed. Generate grades for the current task.');
+        message('The review changed. Generate grades again.');
         return;
       }
       renderGrades(retained.grades);
       generate.textContent = 'Regenerate';
       apply.disabled = false;
-      message('Review the suggested grades. Applying will check that this transcript has not changed.');
+      message('Check the grades. Adjust any before applying.');
     }).catch(error => {
       if (revision !== currentRevision || result !== retained || !dialog?.open) return;
       result = null; snapshot = null;
@@ -181,7 +181,7 @@ function ensure() {
   if (existing && form.contains(existing)) return;
   existing?.remove();
   const button = c('button', { text: 'Grade review', variant: 'soft', accent: ACCENT,
-    attrs: { id: 'babel-review-grader-button', title: 'Grade this review with Babel Review Helper' } });
+    attrs: { id: 'babel-review-grader-button', title: 'Suggest grades for this review' } });
   button.style.margin = '4px 8px'; button.addEventListener('click', open);
   const helper = form.querySelector('#babel-review-magic-button');
   if (helper) helper.after(button); else form.prepend(button);

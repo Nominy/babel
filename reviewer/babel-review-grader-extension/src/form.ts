@@ -17,9 +17,9 @@ export function getWritableForm(doc: Document = document): HTMLElement | null {
 }
 
 export async function applyGrades(grades: GradeScore[], stillCurrent: () => boolean, doc: Document = document): Promise<void> {
-  if (!validGradeScores(grades)) throw new Error('All five grades must be between 1 and 3.');
+  if (!validGradeScores(grades)) throw new Error('Each of the five categories needs one grade: 1, 2, or 3.');
   const root = getWritableForm(doc);
-  if (!root || !stillCurrent()) throw new Error('Open the writable feedback form for this review first.');
+  if (!root || !stillCurrent()) throw new Error('Open the feedback form for this review first.');
   const targets = GRADE_CATEGORIES.map((category, index) => ({
     category, prefix: GRADE_PREFIXES[index], score: grades.find(grade => grade.category === category)!.score
   }));
@@ -30,16 +30,16 @@ export async function applyGrades(grades: GradeScore[], stillCurrent: () => bool
   // Read fresh controls after React commits; only ratings are touched, never comments or submit.
   for (let pass = 0; pass < 3; pass++) {
     for (const target of targets) {
-      if (getWritableForm(doc) !== root || !root.isConnected || !stillCurrent()) throw new Error('The review changed while applying grades. Check the current form before retrying.');
+      if (getWritableForm(doc) !== root || !root.isConnected || !stillCurrent()) throw new Error('The review changed. Check the form and try again.');
       if (selected(target)) continue;
       const radio = root.querySelector<HTMLElement>(`[id="${target.prefix}-${target.score}"]`);
-      if (!radio || radio.matches(':disabled') || radio.hasAttribute('disabled') || radio.getAttribute('aria-disabled') === 'true') throw new Error(`The ${target.category} rating is not writable.`);
+      if (!radio || radio.matches(':disabled') || radio.hasAttribute('disabled') || radio.getAttribute('aria-disabled') === 'true') throw new Error(`Can't set the ${target.category} rating.`);
       radio.click();
       await new Promise(resolve => setTimeout(resolve, 90));
     }
     await new Promise(resolve => setTimeout(resolve, 120));
-    if (!stillCurrent() || getWritableForm(doc) !== root) throw new Error('The review changed while applying grades.');
+    if (!stillCurrent() || getWritableForm(doc) !== root) throw new Error('The review changed. Check the form and try again.');
     if (targets.every(selected)) return;
   }
-  throw new Error('Some ratings did not stay selected. Check the form and retry.');
+  throw new Error("Some ratings didn't stick. Check the form and try again.");
 }

@@ -12,13 +12,13 @@ export function requestHelper(operation: 'ping' | 'snapshot' | 'grade', input?: 
       if (event.source !== window || event.origin !== origin || data?.source !== GRADER_PROTOCOL
         || data.direction !== 'response' || data.requestId !== requestId) return;
       cleanup();
-      if (data.payload?.ok !== true) reject(new Error(data.payload?.error || 'Review Helper could not prepare this review.'));
+      if (data.payload?.ok !== true) reject(new Error(data.payload?.error || "Review Helper couldn't read this review. Try again."));
       else resolve(data.payload);
     };
     const timer = window.setTimeout(() => {
       cleanup(); reject(new Error(operation === 'ping'
-        ? 'Install or reload the updated Babel Review Helper, then refresh this page.'
-        : 'Review Helper timed out while reading the current review. Try again.'));
+        ? 'Install or reload Babel Review Helper, then refresh this page.'
+        : 'Review Helper took too long. Try again.'));
     }, operation === 'ping' ? 1500 : operation === 'grade' ? 185000 : 45000);
     window.addEventListener('message', listener);
     window.postMessage({ source: GRADER_PROTOCOL, direction: 'request', requestId, operation, input }, origin);
@@ -30,12 +30,12 @@ export function validateSnapshot(snapshot: Snapshot | undefined): asserts snapsh
     || !Array.isArray(snapshot.current?.annotations) || !snapshot.original.annotations.length
     || !snapshot.current.annotations.length || snapshot.current.actionId !== snapshot.reviewActionId
     || snapshot.original.actionId === snapshot.current.actionId || snapshot.original.actionLevel !== 1
-    || snapshot.current.actionLevel <= 1) throw new Error('Review Helper did not return a complete L1/current transcript pair.');
+    || snapshot.current.actionLevel <= 1) throw new Error("Couldn't read both transcripts for this review. Refresh the page and try again.");
 }
 
 export function validateResult(result: GradingResult | undefined, snapshot: Snapshot): asserts result is GradingResult {
   if (!result || !validGradeScores(result.grades) || result.reviewActionId !== snapshot.reviewActionId
-    || result.originalActionId !== snapshot.original.actionId) throw new Error('Grades belong to a different review or are incomplete.');
+    || result.originalActionId !== snapshot.original.actionId) throw new Error('These grades are incomplete or belong to another review. Try again.');
 }
 
 export function sameSnapshot(expected: Snapshot, current: Snapshot): boolean {

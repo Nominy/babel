@@ -34,7 +34,7 @@ test('read-only form is rejected before any ratings change', async () => {
   const { doc, root } = fixture();
   root.querySelector('textarea')!.readOnly = true;
   assert.equal(getWritableForm(doc), null);
-  await assert.rejects(applyGrades(grades, () => true, doc), /writable/);
+  await assert.rejects(applyGrades(grades, () => true, doc), /Open the feedback form/);
   assert.equal(root.querySelectorAll('[aria-checked="true"]').length, 5);
 });
 test('task switch interrupts application rather than touching the next form', async () => {
@@ -61,7 +61,7 @@ test('disabled fieldset inherited state is not mistaken for a writable feedback 
   const fieldset = doc.createElement('fieldset');
   root.before(fieldset); fieldset.append(root); fieldset.disabled = true;
   assert.equal(getWritableForm(doc), null);
-  await assert.rejects(applyGrades(grades, () => true, doc), /writable/);
+  await assert.rejects(applyGrades(grades, () => true, doc), /Open the feedback form/);
   assert.equal(root.querySelectorAll('[aria-checked="true"][id$="-1"]').length, 5);
 });
 
