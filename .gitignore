@@ -31,3 +31,4 @@ reviewer/key
 /react-*.json
 /row*-*.json
 /webpack-module-*.json
+/.bench/
