@@ -25,11 +25,11 @@ Run from this directory. Enable Developer mode in `chrome://extensions`, then lo
 | Product | Command | Load folder |
 | --- | --- | --- |
 | [Helper](babel-helper-extension-repo/README.md) | `npm --prefix babel-helper-extension-repo run build` | `babel-helper-extension-repo/babel-helper-extension/` |
-| [Gold Drafting](drafting/gold-drafting-extension/README.md) | `npm --prefix drafting/gold-drafting-extension run build` | `drafting/gold-drafting-extension/` |
+| [Gold Drafting](drafting/gold-drafting-extension/README.md) | `npm --prefix drafting/gold-drafting-extension run build` | `drafting/gold-drafting-extension/babel-gold-drafting-extension/` |
 | [Review Helper](reviewer/review-interceptor-extension/README.md) | `npm --prefix reviewer/review-interceptor-extension run build:dev` | `reviewer/review-interceptor-extension/build/dev/` |
 | [Review Grader](reviewer/babel-review-grader-extension/README.md) | `npm --prefix reviewer/babel-review-grader-extension run build` | `reviewer/babel-review-grader-extension/` |
 
-Helper and Gold `build` commands bump the patch version. For a no-bump rebuild, use `build:core`; Helper also needs `sync:unpacked`. Reload extensions and refresh dashboard tabs after rebuilding. Review Grader requires Review Helper and the current backend. Configure user OpenRouter keys in extension settings for model requests.
+Helper and Gold `build` commands preserve the version and synchronize the unpacked folder; bump versions explicitly with `version:patch` when preparing a release. Reload extensions and refresh dashboard tabs after rebuilding. Review Grader requires Review Helper and the current backend. Configure user OpenRouter keys in extension settings for model requests.
 
 ## Run the backend
 

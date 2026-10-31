@@ -8,7 +8,7 @@ import { registerReviewAddon } from '../src/review-addon';
 import type { Snapshot } from '../src/types';
 
 Object.assign(globalThis, {
-  __BUILD_FLAVOR__: 'dev', __DEFAULT_BACKEND_BASE_URL__: 'http://127.0.0.1:3001',
+  __DEFAULT_BACKEND_BASE_URL__: 'http://127.0.0.1:3001',
   __DEFAULT_BACKEND_BASE_URL_FALLBACKS__: [], __ALLOW_BACKEND_OVERRIDES__: true, __ENABLE_SUBMIT_ANALYTICS__: false
 });
 // The extension's build-time constants must exist before loading its entry dependency.

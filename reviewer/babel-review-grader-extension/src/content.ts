@@ -1,7 +1,6 @@
-import { cancelHelperGrade } from './helper-client';
 import { createComponent as c, themeRoot } from '@nominy/babel-extension-frontend';
 import { registerDomLifecycle, GRADE_CATEGORIES } from '@nominy/babel-babel-runtime';
-import { getSnapshot, requestHelper, sameSnapshot, validateResult } from './helper-client';
+import { cancelHelperGrade, getSnapshot, requestHelper, sameSnapshot, validateResult } from './helper-client';
 import { registerReviewAddon } from './review-addon';
 import { applyGrades, getWritableForm } from './form';
 import type { Grade, GradingResult, Snapshot } from './types';
@@ -73,21 +72,21 @@ async function generateGrades() {
   if (busy) return;
   const currentRevision = ++revision;
   const currentRoute = window.location.href;
+  const stale = () => revision !== currentRevision || window.location.href !== currentRoute || !dialog?.open;
   result = null; snapshot = null; cards.replaceChildren(); setBusy(true);
   message('Reading transcripts…');
   try {
     await requestHelper('ping');
     const captured = await getSnapshot();
-    if (revision !== currentRevision || window.location.href !== currentRoute || !dialog?.open) return;
+    if (stale()) return;
     snapshot = captured;
     message('Grading…');
     activeRequest = crypto.randomUUID();
     const response = await requestHelper('grade', { reviewActionId: captured.reviewActionId, original: captured.original, current: captured.current }, activeRequest);
-    if (revision !== currentRevision || window.location.href !== currentRoute || !dialog?.open) return;
-    if (!response?.ok) throw new Error(response?.error || 'No grades came back. Try again.');
+    if (stale()) return;
     validateResult(response.result, captured);
     const live = await getSnapshot();
-    if (revision !== currentRevision || window.location.href !== currentRoute || !dialog?.open) return;
+    if (stale()) return;
     if (!sameSnapshot(captured, live)) throw new Error('The transcript changed. Generate grades again.');
     result = response.result;
     renderGrades(result!.grades);

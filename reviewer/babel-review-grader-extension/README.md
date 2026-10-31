@@ -14,14 +14,13 @@ npm run build
 
 Load this directory unpacked in `chrome://extensions`; bundles go to `dist/`. Reload Review Helper and refresh the Babel dashboard. Configure the backend address and OpenRouter key in Review Helper, not this addon. Use Review Helper's development build for a local backend.
 
-Review Grader is independent of Gold/Helper audio enhancement. It is not required to enable ZipEnhancer; its former access-provider background worker has been removed.
+Review Grader is independent of Gold/Helper audio enhancement and is not required for ZipEnhancer.
 
 ## Grading a review
 
 With this addon installed, Magic Review prepares grades alongside comments and applies them after feedback. For a manual preview, open the native feedback form, choose **Grade review**, then **Generate grades**. Adjust any of the five category scores before applying. Both workflows use Review Helper's configured backend and key.
 
 Completed previews and manual overrides survive closing and reopening the dialog for the same task. Closing during generation cancels the request; navigation and readonly feedback clear the preview. Reopening checks task identity, and applying checks the current native transcript again, including unsaved text, tags, timing, tracks and metadata. If it changed, generate new grades. Applying changes ratings only, preserves feedback notes and never submits the review.
-
 
 ## Checks and packaging
 

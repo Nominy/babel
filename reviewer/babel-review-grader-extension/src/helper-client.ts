@@ -1,5 +1,4 @@
-import { GRADER_PROTOCOL } from '@nominy/babel-babel-runtime';
-import { gradingSnapshotKey, validGradeScores } from '@nominy/babel-babel-runtime';
+import { GRADER_PROTOCOL, gradingSnapshotKey, validGradeScores } from '@nominy/babel-babel-runtime';
 import type { GradingResult, Snapshot } from './types';
 
 export function requestHelper(operation: 'ping' | 'snapshot' | 'grade', input?: unknown, id?: string): Promise<{ snapshot?: Snapshot; result?: GradingResult; ok?: boolean; error?: string }> {
