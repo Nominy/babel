@@ -16,11 +16,27 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
+      - name: Require SUBMODULES_TOKEN
+        env:
+          SUBMODULES_TOKEN: ${{ secrets.SUBMODULES_TOKEN }}
+        run: |
+          if [ -z "${SUBMODULES_TOKEN}" ]; then
+            echo "::error::Repository secret SUBMODULES_TOKEN is missing or empty. Create a fine-grained PAT (contents: read on the submodule repos, contents: write on Nominy/babel) and run: gh secret set SUBMODULES_TOKEN -R Nominy/babel"
+            exit 1
+          fi
+
+      - name: Configure git auth for private submodules
+        env:
+          SUBMODULES_TOKEN: ${{ secrets.SUBMODULES_TOKEN }}
+        run: git config --global url."https://x-access-token:${SUBMODULES_TOKEN}@github.com/".insteadOf https://github.com/
+
       - name: Check out parent repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
           submodules: recursive
+          token: ${{ secrets.SUBMODULES_TOKEN }}
+          persist-credentials: true
 
       - name: Configure commit identity
         run: |
