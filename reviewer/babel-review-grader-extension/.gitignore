@@ -1,4 +1,7 @@
+.env
+.env.*
 node_modules/
 dist/
 .artifacts/
+.tmp.store.manifest.json
 *.log

@@ -43,6 +43,6 @@ bun run --cwd reviewer/review-backend dev
 
 Backend: `http://127.0.0.1:3001`; health: `/health`; admin: `/templates-lab`. See [backend deployment](reviewer/review-backend/README.md) for credentials, data and production commands.
 
-For the GPU service, follow [L0 Draft Engine installation](drafting/l0-draft-engine/README.md) (Docker/NVIDIA on Linux or Python/NVIDIA on Windows).
+For the GPU service, follow [L0 Draft Engine installation](drafting/l0-draft-engine/README.md) (`Start-WebGPU.ps1` on Windows for the current release; the Docker and Python launchers run the legacy stack).
 
 [Shared browser setup and commands](shared/babel-extension-platform/README.md) are separate from ordinary extension builds. Packaging and store publishing commands remain in each product README; ZIPs go to `.artifacts/`, not source control.
