@@ -13,7 +13,7 @@
 [submodule "drafting/gold-drafting-extension"]
 	path = drafting/gold-drafting-extension
 	url = https://github.com/Nominy/babel-gold-drafting-extension.git
-	branch = updates/recent-local-20261023
+	branch = main
 [submodule "shared/babel-extension-platform"]
 	path = shared/babel-extension-platform
 	url = https://github.com/Nominy/babel-extension-platform.git
