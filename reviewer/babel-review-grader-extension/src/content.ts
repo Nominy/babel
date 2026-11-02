@@ -3,7 +3,10 @@ import { registerDomLifecycle, GRADE_CATEGORIES } from '@nominy/babel-babel-runt
 import { cancelHelperGrade, getSnapshot, requestHelper, sameSnapshot, validateResult } from './helper-client';
 import { registerReviewAddon } from './review-addon';
 import { applyGrades, getWritableForm } from './form';
+import { publishPresence } from './presence';
 import type { Grade, GradingResult, Snapshot } from './types';
+
+publishPresence();
 
 const ACCENT = '#0f766e';
 let dialog: HTMLDialogElement | null = null;

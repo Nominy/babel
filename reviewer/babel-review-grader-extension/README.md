@@ -22,6 +22,10 @@ With this addon installed, Magic Review prepares grades alongside comments and a
 
 Completed previews and manual overrides survive closing and reopening the dialog for the same task. Closing during generation cancels the request; navigation and readonly feedback clear the preview. Reopening checks task identity, and applying checks the current native transcript again, including unsaved text, tags, timing, tracks and metadata. If it changed, generate new grades. Applying changes ratings only, preserves feedback notes and never submits the review.
 
+## Community Center
+
+Babel Workflow Helper's Community Center lists this addon. The content script marks `<html>` with `data-babel-review-grader-extension-id` and `data-babel-review-grader-version`. The addon has no settings of its own and accepts no messages from other extensions.
+
 ## Checks and packaging
 
 ```sh
