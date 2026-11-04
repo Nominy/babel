@@ -11,6 +11,7 @@ cd babel
 git submodule update --init --recursive
 
 npm --prefix shared/babel-extension-platform ci
+npm --prefix shared/babel-inference ci
 npm --prefix babel-helper-extension-repo ci
 npm --prefix drafting/gold-drafting-extension ci
 npm --prefix reviewer/review-interceptor-extension ci
@@ -30,6 +31,14 @@ Run from this directory. Enable Developer mode in `chrome://extensions`, then lo
 | [Review Grader](reviewer/babel-review-grader-extension/README.md) | `npm --prefix reviewer/babel-review-grader-extension run build` | `reviewer/babel-review-grader-extension/` |
 
 Helper and Gold `build` commands preserve the version and synchronize the unpacked folder; bump versions explicitly with `version:patch` when preparing a release. Reload extensions and refresh dashboard tabs after rebuilding. Review Grader requires Review Helper and the current backend. Configure user OpenRouter keys in extension settings for model requests.
+
+## GPU inference development
+
+Gold imports its compute implementation from the private
+[`shared/babel-inference`](shared/babel-inference/README.md) workspace.
+Edit/test kernels, DSP, LFM3, ZipEnhancer and runtime ownership there; Gold keeps
+the Chrome/editor adapters. The workspace README documents standalone GPU gates,
+model/input requirements, durable progress and stop/resume controls.
 
 ## Run the backend
 
