@@ -40,6 +40,44 @@ Edit/test kernels, DSP, LFM3, ZipEnhancer and runtime ownership there; Gold keep
 the Chrome/editor adapters. The workspace README documents standalone GPU gates,
 model/input requirements, durable progress and stop/resume controls.
 
+### Deterministic inference benchmark
+
+On the benchmark workstation, run `bash autoresearch.sh` (Git Bash on Windows).
+It bundles current shared source and runs local real-model inference, without
+downloads or paid requests. Installed workspace dependencies, Chrome/Playwright,
+WebGPU, and the private model/audio fixtures are required; missing or changed
+fixtures fail rather than silently substituting synthetic data.
+
+`METRIC inference_ms` is the sum of two warm-workload medians: LFM3's three-clip
+encoder/decoder sweep and ZipEnhancer's complete 104.1-second mono enhancement
+pass. Separate `lfm3_ms` and `zipenhancer_ms` metrics expose model regressions.
+Three measured repetitions follow warmup. Loading, reference checks and artifact
+persistence are excluded; LFM3 uses precomputed log-mel features. This is an
+inference-workload metric, not extension/UI latency or a full-corpus quality score.
+
+The launcher creates a detached `psmux` session, prints attach/control commands,
+and waits for its terminal receipt. `.runs/autoresearch-*/` retains aggregate
+`status.json`, `events.jsonl`, `process.log`, `result.json`, `metrics.txt`, and
+per-model progress/checkpoints. Sessions exit with their workload. To stop/resume:
+
+```sh
+node shared/babel-inference/bench/autoresearch.mjs --out RUN_DIRECTORY --stop
+bash autoresearch.sh --out RUN_DIRECTORY --resume
+```
+
+Stop prevents new work and requests bounded browser cancellation; completed
+clip/pass receipts survive, while an interrupted unit restarts after warmup.
+Resume validates source/input identities. Use a **new** run directory after
+changing code or inputs. `--stop-after lfm3` exercises the model-stage recovery
+boundary and exits 75 without publishing a successful metric.
+
+Exact LFM3 tokens/text and CUDA embedding tolerances, plus ZipEnhancer waveform
+error and sample-clock checks, gate every measured result against frozen local
+references. The fixture definitions and exact prerequisites live in
+`shared/babel-inference/bench/autoresearch-{lfm3-fixtures,lfm3,zipenhancer}.mjs`.
+Other GPU workloads are never stopped automatically; contention is recorded
+and must be controlled before interpreting speedup claims.
+
 ## Run the backend
 
 ```powershell
