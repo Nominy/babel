@@ -21,3 +21,7 @@
 [submodule "drafting/l0-draft-engine"]
 	path = drafting/l0-draft-engine
 	url = https://github.com/Nominy/babel-l0-draft-engine.git
+[submodule "shared/babel-inference"]
+	path = shared/babel-inference
+	url = https://github.com/Nominy/babel-inference.git
+	branch = main
