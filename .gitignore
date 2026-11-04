@@ -28,3 +28,12 @@ reviewer/key
 /row*-*.json
 /webpack-module-*.json
 /.bench/
+
+# Local editor state and extraction worktrees
+/.env.swp
+/drafting/gold-lfm-extract/
+/drafting/gold-ort-extract/
+/drafting/gold-runtime-extract/
+/drafting/gold-step1-verify/
+/drafting/gold-zip-extract/
+/shared/platform-runtime-extract/
