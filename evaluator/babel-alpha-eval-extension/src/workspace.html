@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Babel Alpha Eval · Local D1</title>
+<style>
+body{font:16px/1.5 system-ui;background:#f5f7fb;color:#192034;max-width:920px;margin:32px auto;padding:0 24px}section{background:white;border:1px solid #dce1ec;border-radius:14px;padding:22px;margin:18px 0}h1{font-size:28px}h2{font-size:20px}button{padding:10px 16px;border:1px solid #b5c3dd;border-radius:8px;background:#eef3ff;cursor:pointer;margin:4px}button:disabled{opacity:.5;cursor:default}progress{width:100%;height:20px}#status,#connection{white-space:pre-wrap}li{margin:12px 0}a{color:#315bd6}small{color:#526079}
+</style>
+<h1>Babel Alpha Eval · Local D1</h1>
+<p>Аудио и текст обрабатываются на этом компьютере. Модель D1 Omni 2B использует WebGPU; ключ и облачный API не нужны.</p>
+<p id="rules"></p>
+<section><h2>Проверка уверенности</h2><label>Порог уверенности D1: <input id="confidence-threshold" type="number" min="0" max="100" step="1" value="65" style="width:75px;padding:8px"> %</label><p>Ниже порога и при __unresolved вопрос остаётся без ответа для ручного выбора. Прозвучит сигнал. В Auto отправка ждёт ручного Submit. Изменения сохраняются и применяются к следующим результатам.</p></section>
+<section id="automatic-setup"><h2>Модель с поддержкой аудио</h2>
+<p>Первая загрузка: около 2,1 ГБ с Hugging Face. Нужны Chrome 130+ с WebGPU / shader-f16 и свободное место на диске. Файлы проверяются по SHA-256 и сохраняются в браузере.</p>
+<button id="install">Скачать модель / проверить установленную</button>
+<p id="install-state"></p><progress id="install-progress" value="0"></progress><p id="install-detail"></p>
+<button id="install-pause">Pause download</button><button id="install-resume">Resume download</button><button id="install-remove">Remove model</button></section>
+<section><h2>Результаты</h2><p id="connection">Подключение…</p><p id="source">Открой задание Babel. Semi-Auto выберет ответы и будет ждать ручного Submit. Auto выберет ответы и отправит задание.</p><p id="status">Ожидание задания.</p><button id="stop" disabled>Stop inference</button><button id="approve" hidden>Approve</button><ol id="results"></ol></section>
+<p><small>Проценты в результатах — оценки модели, а не измеренная точность. Перед Auto проверь несколько заданий в Semi-Auto. При низкой уверенности или __unresolved задание остаётся для ручного ответа. Клавиша 9 нажимает доступную кнопку Submit.</small></p>
+<p><a href="notices/LiquidAI-LICENSE.txt">Лицензия модели</a> · <a href="notices/LiquidAI-NOTICE.txt">Model notice</a> · <a href="notices/ONNXRuntime-ThirdPartyNotices.txt">Third-party notices</a></p>
+<script type="module" src="d1-page.js"></script></html>

@@ -1,0 +1,11 @@
+{
+  "name": "@nominy/babel-alpha-eval-companion",
+  "version": "0.3.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "typecheck": "node ../../shared/babel-inference/node_modules/typescript/bin/tsc -p tsconfig.json"
+  }
+}
