@@ -29,8 +29,29 @@ Run from this directory. Enable Developer mode in `chrome://extensions`, then lo
 | [Gold Drafting](drafting/gold-drafting-extension/README.md) | `npm --prefix drafting/gold-drafting-extension run build` | `drafting/gold-drafting-extension/babel-gold-drafting-extension/` |
 | [Review Helper](reviewer/review-interceptor-extension/README.md) | `npm --prefix reviewer/review-interceptor-extension run build:dev` | `reviewer/review-interceptor-extension/build/dev/` |
 | [Review Grader](reviewer/babel-review-grader-extension/README.md) | `npm --prefix reviewer/babel-review-grader-extension run build` | `reviewer/babel-review-grader-extension/` |
+| [Alpha Eval — Quiz & D1](evaluator/babel-alpha-eval-extension/README.md) | `npm --prefix evaluator/babel-alpha-eval-extension run build` | `evaluator/babel-alpha-eval-extension/build/` |
 
 Helper and Gold `build` commands preserve the version and synchronize the unpacked folder; bump versions explicitly with `version:patch` when preparing a release. Reload extensions and refresh dashboard tabs after rebuilding. Review Grader requires Review Helper and the current backend. Configure user OpenRouter keys in extension settings for model requests.
+
+### Alpha Eval: Quiz and local D1
+
+The [Alpha Eval companion](evaluator/babel-alpha-eval-extension/README.md) combines the
+two-column evaluation layout with **Quiz Mode**, **Semi-Auto**, **Auto** and settings.
+Semi-Auto always waits for manual Submit. Auto also waits for a human whenever a
+question is unresolved or below the configurable confidence threshold (65% by
+default); uncertain questions remain unanswered and sound an alert. The native
+mandatory-listening gate and native Submit validation still apply. **9** submits
+only a completed, unlocked form; Quiz uses **1/2/3** for Yes/No/back.
+
+This consumer reuses the shared D1 Omni audio/WebGPU engine and installer. Its
+[Library rules and provenance](evaluator/babel-alpha-eval-extension/LIBRARY-RULES.md)
+include nine documents and 572 reference examples. Practical Reboot Guide is
+excluded. Model scores are not measured accuracy; this is an experimental
+unpacked extension and real tasks still need manual quality checks.
+
+Build, then test with
+`npm --prefix evaluator/babel-alpha-eval-extension test`. No model weights,
+audio recordings, API keys, or browser profiles are included in source control.
 
 ### Experimental on-device decision models
 

@@ -1,0 +1,4078 @@
+{
+  "revision": "ru-alpha-library-2026-12-11",
+  "capturedAt": "2026-12-11T06:20:02.087Z",
+  "sources": [
+    {
+      "title": "Spelling names",
+      "id": "ae6a0b8b-277f-4ba2-ac76-6b4ce284c05b",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=ae6a0b8b-277f-4ba2-ac76-6b4ce284c05b"
+    },
+    {
+      "title": "Mixed numeric/written sequences",
+      "id": "c1f4ca2f-e253-471a-a018-3fb68a05c41e",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=c1f4ca2f-e253-471a-a018-3fb68a05c41e"
+    },
+    {
+      "title": "How to answer Questions 1–3",
+      "id": "0b9f9d6d-e805-4c37-b38f-a43f1ebf110a",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=0b9f9d6d-e805-4c37-b38f-a43f1ebf110a"
+    },
+    {
+      "title": "Film name",
+      "id": "13255e1a-9fd8-4933-87cd-30f371779508",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=13255e1a-9fd8-4933-87cd-30f371779508"
+    },
+    {
+      "title": "Slang in formal situations",
+      "id": "571e26c9-9580-4810-85c0-2f2bdda1bd1c",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=571e26c9-9580-4810-85c0-2f2bdda1bd1c"
+    },
+    {
+      "title": "Логика предложения - Q3",
+      "id": "4e067072-eceb-4ad2-80fc-a55f0996234d",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=4e067072-eceb-4ad2-80fc-a55f0996234d"
+    },
+    {
+      "title": "Математические уравнения",
+      "id": "c581a1c9-8351-41f6-a909-bfda345737e0",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=c581a1c9-8351-41f6-a909-bfda345737e0"
+    },
+    {
+      "title": "Произношение по буквам",
+      "id": "17bbd8cd-e7ed-4905-a068-4bcfc19d6bc3",
+      "updated": "2026-12-09",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=17bbd8cd-e7ed-4905-a068-4bcfc19d6bc3"
+    },
+    {
+      "title": "RU Alphanumerics Style guide",
+      "id": "01a1b121-f0ae-7aed-bdf7-417b08abae47",
+      "updated": "2026-11-06",
+      "url": "https://dashboard.babel.audio/projects/3882e77e-3ace-4ff2-b2df-290e3439cfce?doc=01a1b121-f0ae-7aed-bdf7-417b08abae47"
+    }
+  ],
+  "columns": [
+    "L1 category",
+    "L2 category",
+    "L3 category",
+    "Written form example",
+    "Spoken form example"
+  ],
+  "pageSizes": [
+    200,
+    200,
+    172
+  ],
+  "rows": [
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Phone numbers",
+      "8 (495) 555-01-32",
+      "восемь, четыреста девяносто пять, пятьсот пятьдесят пять, ноль один, тридцать два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Phone numbers",
+      "8 (495) 555-01-32",
+      "восемь, четыреста девяносто пять, три пятерки, ноль один, тридцать два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Phone numbers",
+      "8 (495) 555-01-32",
+      "восемь, четыре девять пять, пять пять пять, ноль один, три два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Phone numbers",
+      "8 (495) 555-01-32",
+      "восемьсот сорок девять, четыре пятерки, ноль один, тридцать два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Phone numbers",
+      "8 (495) 555-01-32",
+      "восемьсот сорок девять, четыре пятерки, ноль один, три два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Phone numbers",
+      "(+) 7 (495) 555-01-32",
+      "плюс семь, четыреста девяносто пять, пятьсот пятьдесят пять, ноль один, тридцать два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "101",
+      "сто один"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "102",
+      "сто два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "вызывай 102",
+      "вызывай полицию"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "вызывай 102",
+      "вызывай сто два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "103",
+      "сто три"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "звони 103",
+      "звони в скорую"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "звони 103",
+      "звони сто три"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "104",
+      "сто четыре"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Emergency Phone numbers",
+      "112",
+      "сто двенадцать"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Payment card numbers",
+      "4242 7812 3456 9010",
+      "Четыре два четыре два, семь восемь один два, три четыре пять шесть, девять ноль один ноль"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Payment card numbers",
+      "4242 7812 3456 9010",
+      "Сорок два сорок два, семьдесят восемь двенадцать, тридцать четыре пятьдесят шесть, девяносто десять"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Social handles",
+      "@official_kirkorov",
+      "собака official нижнее подчеркивание kirkorov"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Social handles",
+      "@official_kirkorov",
+      "собачка official нижнее подчеркивание kirkorov"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Social handles",
+      "@official_kirkorov",
+      "собачка official пол kirkorov"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Vehicle identification numbers (VINs)",
+      "1HGCM82633A004352",
+      "один ЭЙЧ ДЖИ СИ ЭМ восемь два шесть тридцать три Эй два нуля четыре три пять два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Vehicle identification numbers (VINs)",
+      "1HGCM82633A004352",
+      "один ЭЙЧ ДЖИ СИ ЭМ восемь два шесть три три Эй два нуля четыре три пять два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Licence plates",
+      "У123AP 199",
+      "У один два три А Эр сто девяносто девятый регион"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Licence plates",
+      "У123AP 199",
+      "У один два три А Эр сто девяносто девять"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Licence plates",
+      "У123AP 199",
+      "У сто двадать три А Эр сто девяносто девятый регион"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Licence plates",
+      "У123AP 199",
+      "У А ЭР сто двадцать три сто девяносто девятый регион"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Social security number",
+      "СНИЛС 116-973-385 89",
+      "Снилс сто шестнадцать девятьсот семьдесят три триста восемьдесят пять восемьдесят девят"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Medical insurance number",
+      "Полис ОМС 1234 5678 9123 4567",
+      "Полис О Мэ Эс один два три четыре пять шесть семь восемь девять один два три четыре пять шесть семь"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Medical insurance number",
+      "Полис ОМС 1234 5678 9123 4567",
+      "Полис Обязательного медицинского страхования двенадцать тридцать четыре пятьдесят шесть семьдесят восемь девяносто один двадцать три сорок пять шестьдесят семь"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Taxpayer Identification Number",
+      "ИНН: 770412345678",
+      "И Эн Эн семьдесят семь ноль четыре двенадцать тридцать четыре пятьдесят шесть семьдесят восемь"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Seat 14 F",
+      "место четырнадцать Эф"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Рейс UA 1234",
+      "рейс У А двенадцать тридцать четыре"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Рейс УА 1234",
+      "Уральские Авиалинии рейс двенадцать тридцать четыре"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "М40",
+      "Эм сорок"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "М40-A",
+      "Эм сорок А"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "37А",
+      "Маршрут тридцать семь А"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Э/П 1276",
+      "Электропоезд двенадцать семьдесят шесть"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Э/П 1276",
+      "Электричка двенадцать семьдесят шесть"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "На Курском в-ле садишься на любую электричку до ст. \"Никольское\", потом на автобусе 22 или 22-а, или на 22й маршрутке до ст. \"Универмаг\" или \"4-я линия\"",
+      "На Курском вокзале садишься на любую электричку до станции Никольское потом на автобусе двадцать втором или двадцать два А или на двадцать второй маршрутке до станции Универмаг или четвертая линия."
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "100",
+      "сотый автобус"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "я поеду на 100",
+      "я поеду на сотке"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "100",
+      "автобус номер сто"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "M3",
+      "Эм три Украина"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "М3",
+      "Эм три"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "М3",
+      "трасса Эм три"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Р132",
+      "Эр сто тридцать два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "ЦКАД",
+      "Центральная кольцевая автомобильная дорога"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "МКАД",
+      "Московская кольцевая автомобильная дорога"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "МКАД",
+      "МКАД"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "3-е транспортное кольцо",
+      "Третье транспортное кольцо"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "3-е транспортное кольцо",
+      "Третье транспортное"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "3-е транспортное кольцо",
+      "Трёшка"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "ТТК",
+      "Третье транспортное кольцо"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "ТТК",
+      "Тэ Тэ Ка"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "трамвай 23",
+      "трамвай двадцать три"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "пересесть на трамвай № 23",
+      "пересесть на двадцать третий трамвай"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Троллейбус № 1",
+      "троллейбус номер один"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Троллейбус № 1",
+      "первый троллейбус"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Троллейбус № 1",
+      "первый тралик"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Внимание, поезд следует до ст м. ВДНХ",
+      "Внимание поезд следует до станции метро ВДНХ"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Внимание, поезд следует до м. ВДНХ",
+      "Внимание поезд следует до станции ВДНХ"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Внимание, поезд следует до станции ВДНХ",
+      "Внимание поезд следует до станции ВДНХ"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "Transportation Information",
+      "Живут на м. Автозаводская, а учатся на м. Сокол",
+      "Живут на Автозаводской, а учатся на Соколе"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "ISBNs",
+      "ISBN 978-5-906929-66-2",
+      "Ай Эс Би Эн девятьсот семьдесят восемь дефис пять дефис девятьсот шесть девяносто два девять дефис шестьдесят шесть дефис два"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "DDC",
+      "УДК 087.5",
+      "У Дэ Ка ноль восемьдесят семь точка пять"
+    ],
+    [
+      "Numeric identifiers",
+      "Identifiers",
+      "LCC",
+      "ББК 92яб",
+      "Бэ Бэ Ка девяносто два Я Бэ"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "ул. Тверская, д. 5, кв. 42, г. Москва, 125009, Россия",
+      "улица Тверская, дом пять, квартира сорок два, город Москва, двенадцать, пятьдесят, ноль девять, Россия"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "ул. Тверская, д. 5, кв. 42, г. Москва, 125009, Россия",
+      "улица Тверская, дом пять, квартира сорок два, город Москва, индекс сто двадцать пять ноль ноль девять, Россия"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "31 км. МКАД",
+      "Тридцать первый километр МКАД"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "31 км. МКАД",
+      "Тридцать один километр МКАД"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Кривоколенный пер.",
+      "Кривоколенный переулок"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Коломенский пр-д",
+      "Коломенский проезд"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Новый б-р",
+      "Новый бульвар"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Новый бул.",
+      "Новый бульвар"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Березовая ал.",
+      "Березовая аллея"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Березин туп.",
+      "Березин тупик"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "5-я линия В.О., д. 25",
+      "Пятая линия Васильевского острова, дом двадцать пять"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "5-я лин. В.О., д. 25",
+      "Пятая линия Васильевского острова, дом двадцать пять"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "к. Грибоедова",
+      "канал Грибоедова"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "кан. Грибоедова",
+      "канал Грибоедова"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Нагатинская наб.",
+      "Нагатинская набережная"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Ленинградское ш.",
+      "Ленинградское шоссе"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "пр. Ленина, д. 10, корп. 2, стр. 1, офис 3, г. Екатеринбург, Свердловская обл., 622214, Россия",
+      "проспект Ленина, дом десять, корпус два, строение один, офис три, город Екатеринбург, Свердловская область, шестьдесят два, двадцать два, четырнадцать, Россия"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "пр-т Ленина",
+      "проспект Ленина"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "пл. Ленина",
+      "площадь Ленина"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Ленинский район",
+      "Ленинский район"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Ленинский р-н",
+      "Ленинский район"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Шестой кв-л",
+      "Шестой квартал"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "6-й кв-л",
+      "Шестой квартал"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Октябрьский микрорайон",
+      "Октябрьский микрорайон"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Октябрьский мкр-н",
+      "Октябрьский микрорайон"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Октябрьский мкр.",
+      "Октябрьский микрорайон"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "СНТ Дружба, дом 5",
+      "Садоводческое некоммерческое товарищество Дружба, дом пять"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "СНТ Дружба, дом 5",
+      "Эс Эн Тэ Дружба, дом пять"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Саратовская обл.",
+      "Саратовская область"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Краснодарский край",
+      "Краснодарский край"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "респ. Татарстан",
+      "республика Татарстан"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Еврейская Аобл",
+      "Еврейская автономная область"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "Ханты-Мансийский АО",
+      "Ханты-Мансийский автономный округ"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "ЗАО г. Москва",
+      "Западный Административный Округ города Москва"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Postal addresses",
+      "ЗАО г. Москва",
+      "З А О города Москва"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Email addresses",
+      "claims.team@example.com",
+      "claims точка team собака example точка com"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Email addresses",
+      "claims.team@example.com",
+      "claims точка team собачка example точка com"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "URLs / domains",
+      "example.com/legal/terms",
+      "example точка com слэш legal слэш terms"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "URLs / domains",
+      "www.example.com/legal/terms",
+      "Вэ Вэ Вэ example точка com слэш legal слэш terms"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "URLs / domains",
+      "www.example.com/legal/terms",
+      "три Даблю example точка com слэш legal слэш terms"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "URLs / domains",
+      "www.example.com/legal/terms",
+      "Даблю Даблю Даблю точка example точка com слэш legal слэш terms"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "IP addresses",
+      "192.168.1.1",
+      "Сто девяносто два точка сто шестьдесят восемь точка один точка один"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "IP addresses",
+      "192.168.1.1",
+      "один девять два точка один шесть восемь точка один точка один"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "MAC addresses",
+      "00:1A:2B:3C:4D:5E",
+      "Ноль ноль двоеточие один Эй двоеточие два Би двоеточие три Си двоеточие четыре Ди двоеточие пять И"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "MAC addresses",
+      "00:1A:2B:3C:4D:5E",
+      "Два нуля двоеточие один А двоеточие два Бэ двоеточие три Цэ двоеточие четыре Дэ двоеточие пять Е"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "File paths",
+      "C:\\Users\\alex\\Documents\\report.csv",
+      "Си двоеточие обратная косая Users обратная косая Alex обратная косая Documents обратная косая report точка си эс ви"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "File paths",
+      "C:\\Users\\alex\\Documents\\report.docx",
+      "Диск Цэ двоеточие обратный слэш Users обратный слэш Alex обратный слэш Documents обратный слэш report точка докс"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Coordinates",
+      "55°45′21″ с. ш.",
+      "пятьдесят пять градусов сорок пять минут двадцать одна секунда северной широты"
+    ],
+    [
+      "Numeric identifiers",
+      "Addresses / locators",
+      "Coordinates",
+      "37°37′04″ в. д.",
+      "тридцать семь градусов тридцать семь минут четыре секунды восточной долготы"
+    ],
+    [
+      "Numeric identifiers",
+      "Access credentials",
+      "Symbol-bearing passwords",
+      "Xk9$mQ!2",
+      "Икс большая к маленькая девять знак доллар м маленькая кью большая восклицательный знак два"
+    ],
+    [
+      "Numeric identifiers",
+      "Access credentials",
+      "Symbol-bearing passwords",
+      "Xk9$mQ!2",
+      "Большая икс маленькая к девять знак доллар маленькая м заглавная кью восклицательный знак два"
+    ],
+    [
+      "Numeric identifiers",
+      "Access credentials",
+      "Symbol-bearing passwords",
+      "Xk9$mQ!2",
+      "Заглавная икс маленькая к девять знак доллар маленькая м большая кью восклицательный знак два"
+    ],
+    [
+      "Numeric identifiers",
+      "Access credentials",
+      "Symbol-bearing passwords",
+      "Xk9$mQ!2",
+      "Икс большая кей маленькая девять знак доллар эм маленькая кью большая восклицательный знак два"
+    ],
+    [
+      "Numeric identifiers",
+      "Access credentials",
+      "Symbol-bearing passwords",
+      "S12iCgEV",
+      "Большая эс как доллар двенадцать и с точкой эс русская большая английская гэ малнькая е русская большая вэ птичкой большая"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Access codes",
+      "BA7X2K",
+      "Би Эй семь Икс два Кей"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Serial numbers",
+      "SN-987654",
+      "Серийный номер девять восемь семь шесть пять четыре"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Serial numbers",
+      "SN-987654",
+      "Эс Эн тире девять восемь семь шесть пять четыре"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "SKUs",
+      "SKU-AX42-BL",
+      "Эс Кей Ю тире Эй Икс четыре два тире Би Эль"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "SKUs",
+      "SKU-AX42-BL",
+      "Эс Кей Ю тире Эй Икс сорок два тире Би Эль"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "SKNs",
+      "SKN-AERO-TSH-BLK-S",
+      "Эс Ка Эн Аэро Ти Эс Ха Блэк Эс"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Tracking codes",
+      "1Z999AA10123456784",
+      "Один Зэт девять девять девять А А один ноль один ноль один два три четыре пять шесть семь восемь четыре"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Tracking codes",
+      "1Z999AA10123456784",
+      "Один Зи три девятки Эй Эй сто один двести тридцать четыре пятьсот шестьдесят семь восемьдесят четыре"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Tracking codes",
+      "1Z999AA10123456784",
+      "Один Зэд три девятки Эй Эй десять двенадцать тридцать четыре пятьдесят шесть семьсот восемьдесят четыре"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Tracking codes",
+      "1Z999AA10123456784",
+      "Один Зэд девять девять девять Эй Эй один ноль один два три четыре пять шесть семь восемь четыре"
+    ],
+    [
+      "Codes & exact sequences",
+      "Codes",
+      "Confirmation numbers",
+      "CNF-7P4K9",
+      "Си Эн Эф тире семь Пи четыре Кей девять"
+    ],
+    [
+      "Codes & exact sequences",
+      "Mixed forms",
+      "Version numbers",
+      "v3.1.4",
+      "Версия три точка один точка четыре"
+    ],
+    [
+      "Codes & exact sequences",
+      "Mixed forms",
+      "Version numbers",
+      "v3.1.4",
+      "Версия три один четыре"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Cardinal numbers",
+      "1247",
+      "Тысяча двести сорок семь"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Cardinal numbers",
+      "1247",
+      "Одна тысяча двести сорок семь"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Cardinal numbers",
+      "1247",
+      "тыща двести сорок семь"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Cardinal numbers",
+      "1000",
+      "косарь"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Cardinal numbers",
+      "2000",
+      "два косаря"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Cardinal numbers",
+      "1000",
+      "штука"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Cardinal numbers",
+      "444",
+      "три четверки"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Ordinals",
+      "5-й день",
+      "пятый день"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Ordinals",
+      "5-е место",
+      "пятое место"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Ordinals",
+      "5-я книга",
+      "пятая книга"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Ordinals",
+      "Мы 5-ые",
+      "Мы пятые"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Roman numerals",
+      "Пётр I",
+      "Пётр Первый"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Roman numerals",
+      "XIX век",
+      "девятнадцатый век"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Roman numerals",
+      "том V часть II",
+      "пятый том вторая часть"
+    ],
+    [
+      "Numbers & quantities",
+      "Number forms",
+      "Roman numerals",
+      "том V часть II",
+      "том пять часть два"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Fractions and ratios",
+      "3/4",
+      "Три четверти"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Fractions and ratios",
+      "3/4",
+      "Три четвёртых"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Fractions and ratios",
+      "3/4",
+      "Три из четырёх"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Fractions and ratios",
+      "5 7/12",
+      "пять и семь двенадцатых"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Fractions and ratios",
+      "5 7/12",
+      "пять целых семь двенадцатых"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Fractions and ratios",
+      "3:4",
+      "три к четырем"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Fractions and ratios",
+      "1:1",
+      "один к одному"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Decimals",
+      "98,6",
+      "девяносто восемь целых шесть десятых"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Decimals",
+      "98,6",
+      "девяносто восемь целых и шесть десятых"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Decimals",
+      "98,6",
+      "девяносто восемь целых с шестью десятыми"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Decimals",
+      "98,6",
+      "девяносто восемь и шесть"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Decimals",
+      "98,6",
+      "девяносто восемь запятая шесть"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Ranges and Spans",
+      "3–5 рабочих дней",
+      "три пять рабочих дней"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Ranges and Spans",
+      "3–5 рабочих дней",
+      "от трех до пяти рабочих дней"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Ranges and Spans",
+      "3–5 рабочих дней",
+      "три тире пять рабочих дней"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Ranges and Spans",
+      "3–5 рабочих дней",
+      "в течение трёх пяти рабочих дней"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Percentages",
+      "12,50 %",
+      "двенадцать целых пятьдесят сотых процента"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Percentages",
+      "12,50 %",
+      "двенадцать и пятьдесят сотых процента"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Percentages",
+      "12,50 %",
+      "двенадцать с половиной процентов"
+    ],
+    [
+      "Numbers & quantities",
+      "Quantitative values",
+      "Percentages",
+      "12,5 %",
+      "двенадцать с половиной процентов"
+    ],
+    [
+      "Numbers & quantities",
+      "Performance measures",
+      "Scores and Results",
+      "3–1",
+      "три к одному"
+    ],
+    [
+      "Numbers & quantities",
+      "Performance measures",
+      "Scores and Results",
+      "3–1",
+      "три один"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "25°С",
+      "двадцать пять градусов Цельсия"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "25°С",
+      "двадцать пять градусов по Цельсию"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "25°С",
+      "двадцать пять градусов по шкале Цельсия"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "25°С",
+      "плюс двадцать пять градусов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "25°С",
+      "плюс двадцать пять"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "25°С",
+      "двадцать пять градусов тепла"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "36,6 °C",
+      "тридцать шесть и шесть"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Temperature",
+      "36,6 °C",
+      "тридцать шесть и шесть градусов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Distance",
+      "2,5 км",
+      "два с половиной километра"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Distance",
+      "2,5 км",
+      "два и пять десятых километра"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Distance",
+      "2,5 км",
+      "два километра пятьсот метров"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Volume",
+      "750 мл.",
+      "семьсот пятьдесят миллилитров"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Volume",
+      "0,75 л.",
+      "ноль семьдесят пять"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Volume",
+      "1,5 л",
+      "Полтора литра"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Volume",
+      "1,5 л",
+      "Один литр пятьсот миллилитров"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Volume",
+      "5 m³",
+      "Пять кубических метров"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Volume",
+      "5 m³",
+      "Пять метров кубических"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Volume",
+      "5 m³",
+      "пять кубов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Area",
+      "5 m²",
+      "пять метров квадратных"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Area",
+      "5 m²",
+      "пять квадратных метров"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Area",
+      "5 m²",
+      "пять квадратов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два с половиной килограмма"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "две целых пять десятых килограмма"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два и пять десятых килограмма"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два килограмма пятьсот грамм"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два килограмма и пятьсот грамм"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два и пять килограмма"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два и пять кг"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два с половиной кило"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Mass or weight",
+      "2,5 кг",
+      "два пятьсот"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "45 минут",
+      "сорок пять минут"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "45 минут",
+      "сорок пять мин"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "1:10",
+      "один час десять минут"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "1:10",
+      "час и десять минут"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "1:10",
+      "час десять"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "12:45",
+      "двенадцать сорок пять"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "12:45",
+      "двенадцать часов сорок пять минут"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "12:45",
+      "Без четверти час"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Time",
+      "12:45",
+      "сорок пять минут первого"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Speed",
+      "65 км/ч",
+      "шестьдесят пять километров в час"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Speed",
+      "65 км. в час",
+      "шестьдесят пять километров в час"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "1.5 kW",
+      "Полтора киловатт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "1.5 kW",
+      "Один и пять киловатт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "1,5 кВт",
+      "Один и пять киловатт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "1,5 кВт",
+      "Один киловатт пятьсот ватт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "1,5 кВт",
+      "Один и пять десятых киловатта"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "1,5 кВт",
+      "Одна целая пять десятых киловатта"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "1,5 кВт",
+      "Один с половиной киловатт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "500 Вт",
+      "Пятьсот ватт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "0,5 кВт",
+      "Пятьсот ватт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "0,5 кВт",
+      "Ноль целых пять десятых киловатт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "0,5 кВт",
+      "Половина киловатта"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "0,5 кВт",
+      "Пол киловатта"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "0,5 кВт",
+      "Ноль запятая пять киловатт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "12 V / 2 A",
+      "двенадцать вольт и два ампера"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Electrical",
+      "12 В / 2 А",
+      "двенадцать вольт два ампера"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Size",
+      "10×15 см",
+      "десять на пятнадцать"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Size",
+      "Телевизор 32\"",
+      "телевизор тридцать два дюйма"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Angles",
+      "45°",
+      "сорок пять градусов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Angles",
+      "45°",
+      "угол сорок пять градусов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Angles",
+      "90°",
+      "прямой угол"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Angles",
+      "90°",
+      "девяносто градусов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Angles",
+      "90°",
+      "угол девчносто градусов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Data storage",
+      "256 GB",
+      "двести пятьдесят шесть гигабайт"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Data storage",
+      "256 GB",
+      "двести пятьдесят шесть гигов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$1240,75",
+      "Одна тысяча двести сорок долларов семьдесят пять центов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$1240,75",
+      "Одна тыща двести сорок долларов семьдесят пять центов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$1240,75",
+      "Тыща двести сорок баксов семьдесят пять центов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$1240,75",
+      "Одна тысяча двести сорок долларов и семьдесят пять центов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$1240,75",
+      "тысяча двести сорок долларов семьдесят пять центов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$10",
+      "Десять долларов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$10",
+      "Десять баксов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$10.00",
+      "Десять гринов"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "$10.00",
+      "Десять бачей"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "140,00 €",
+      "сто сорок евро"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "140,00 €",
+      "Сто сорок евриков"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "96,00 RUB",
+      "девяносто шесть рублей"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "96,00 RUB",
+      "девяносто шесть российских рублей"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "96,00 руб",
+      "девяносто шесть рублей"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "96,00 руб",
+      "девяносто шесть рябчиков"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "96,31 RUB",
+      "девяносто шесть рублей тридцать одна копейка"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Currency and prices",
+      "96,31 RUB",
+      "Девяносто шесть рублей и тридцать одна копейка"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Formats",
+      "A4",
+      "А четыре"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Formats",
+      "A4",
+      "Лист А четыре"
+    ],
+    [
+      "Numbers & quantities",
+      "Units & measurements",
+      "Formats",
+      "A5",
+      "А пять"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Numeric dates",
+      "04.03.2026",
+      "четвёртое марта две тысячи двадцать шестого года"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Numeric dates",
+      "4 марта 2026 года",
+      "четвёртое марта две тысячи двадцать шестого года"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Numeric dates",
+      "04.03.2026",
+      "четвёртое марта две тысячи двадцать шестого"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Numeric dates",
+      "04.03.2026",
+      "четвёртое третье две тысячи двадцать шестого"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Numeric dates",
+      "04.03.2026",
+      "ноль четвертое ноль третье две тысячи двадцать шестого года"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Mixed Dates",
+      "31 марта",
+      "тридцать первое марта"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Mixed Dates",
+      "31-е марта",
+      "тридцать первое марта"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Years",
+      "2026 г.",
+      "Две тысячи двадцать шестой"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Years",
+      "2026 г.",
+      "Две тысячи двадцать шестой год"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Years",
+      "2026",
+      "двадцать шестой"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Years",
+      "В 2000-х",
+      "В двухтысячных"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Years",
+      "В 2000-х гг.",
+      "В двухтысячных годах"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Years",
+      "В 2000 году",
+      "В двухтысячном году"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028",
+      "Две тысячи двадцать шестой две тысячи двадцать восьмой"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028 г.",
+      "Две тысячи двадцать шестой две тысячи двадцать восьмой год."
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028 г.",
+      "С две тысячи двадцать шестого по две тысячи двадцать восьмой год"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028 г.",
+      "с двадцать шестого по двадцать восьмой"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028 г.",
+      "в период с две тысячи двадцать шестого по две тысячи двадцать восьмой"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028 г.",
+      "на протяжении две тысячи двадцать шестого по две тысячи двадцать восьмой"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028 г.",
+      "две тысячи двадцать шестой две тысячи двадцать седьмой и две тысячи двадцать восьмой"
+    ],
+    [
+      "Dates & times",
+      "Date forms",
+      "Year ranges",
+      "2026–2028 г.",
+      "две тысячи двадцать шестой тире две тысячи двадцать восьмой"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "4:30 PM",
+      "четыре тридцать вечера"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "4:30 AM",
+      "четыре тридцать утра"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "4:30",
+      "четыре тридцать утра"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "4:30",
+      "четыре тридцать"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "4:30",
+      "пол пятого"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "4:30",
+      "тридцать минут пятого"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:30",
+      "пол пятого"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:30",
+      "четыре тридцать вечера"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:30",
+      "четыре тридцать"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:30",
+      "шестнадцать тридцать"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:45",
+      "шестнадцать сорок пять"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:45",
+      "без пятнадцати пять"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:45",
+      "без четверти пять"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:15",
+      "шестнадцать пятнадцать"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:15",
+      "пятнадцать минут пятого"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:00",
+      "шестнадцать ноль ноль"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:00",
+      "шестнадцать ровно"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:05",
+      "пять минут пятого"
+    ],
+    [
+      "Dates & times",
+      "Time forms",
+      "Clock times",
+      "16:55",
+      "без пяти пять"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 + 2 = 4",
+      "два плюс два равно четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 + 2 = 4",
+      "два плюс два четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 + 2 = 4",
+      "два прибавить два четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 + 2 = 4",
+      "два и два четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 + 2 = 4",
+      "к двум прибавить два"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 - 2 = 0",
+      "два минус два равно ноль"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 - 2 = 0",
+      "два минус два ноль"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 - 2 = 0",
+      "два отнять два ноль"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 - 2 = 0",
+      "у двух отнять два"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 × 2 = 4",
+      "два умножить на два равно четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 × 2 = 4",
+      "два умножить на два четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 × 2 = 4",
+      "два на два четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 × 2 = 4",
+      "дважды два четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 : 2 = 1",
+      "два делить на два равно один"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 : 2 = 1",
+      "два делить на два один"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 : 2 = 1",
+      "два поделить на два один"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 : 2 = 1",
+      "два разделить на два один"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "2 : 2 = 1",
+      "два на два один"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "(2 + 3) × 4",
+      "два плюс три в скобках умножить на четыре"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "5 ≠ 3",
+      "пять не равно трём"
+    ],
+    [
+      "Technical notation",
+      "Mathematical expressions",
+      "Equations / calculations",
+      "a ± b",
+      "а плюс минус бэ"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Scientific notation",
+      "6.022 × 10²³",
+      "шесть целых двадцать две тысячных на десять в двадцать третьей степени"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Scientific notation",
+      "7.2 × 10⁻⁴",
+      "семь целых две десятых умножить на десять в минус четвёртой степени"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Binary / hexadecimal notation",
+      "0xFFB452",
+      "Ноль икс эф эф би четыре пять два"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "C++",
+      "Си плас плас"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "C++",
+      "си плюс плюс"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "SQL",
+      "Эс Кью Эль"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "SQL",
+      "сиквел"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "C#",
+      "Си шарп"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "Python",
+      "Пайтон"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "Python",
+      "Питон"
+    ],
+    [
+      "Technical notation",
+      "Notation",
+      "Programming / code notation",
+      "JavaScript",
+      "Джава скрипт"
+    ],
+    [
+      "Technical notation",
+      "Scientific / chemical formulas",
+      "Chemical formulas",
+      "H₂O",
+      "Аш два О"
+    ],
+    [
+      "Technical notation",
+      "Scientific / chemical formulas",
+      "Chemical formulas",
+      "H₂O",
+      "два водорода один кислород"
+    ],
+    [
+      "Technical notation",
+      "Scientific / chemical formulas",
+      "Chemical formulas",
+      "H₂SO₄",
+      "Аш два Эс О четыре"
+    ],
+    [
+      "Technical notation",
+      "Scientific / chemical formulas",
+      "Chemical formulas",
+      "NaCl",
+      "Натрий хлор"
+    ],
+    [
+      "Technical notation",
+      "Scientific / chemical formulas",
+      "Chemical formulas",
+      "NaCl",
+      "хлорид натрия"
+    ],
+    [
+      "Technical notation",
+      "Structured references / citations",
+      "Legal citations",
+      "«Федеральный закон от 27.07.2006 № 152-ФЗ, ст. 6»",
+      "Федеральный закон от двадцать седьмого июля две тысячи шестого года номер сто пятьдесят два ФЗ статья шесть"
+    ],
+    [
+      "Technical notation",
+      "Structured references / citations",
+      "Legal citations",
+      "ст. 395 ГК РФ",
+      "статья триста девяносто пятая Гражданского кодекса Российской Федерации"
+    ],
+    [
+      "Symbols & written structure",
+      "Spoken punctuation",
+      "Punctuation in filenames",
+      "Открой report.pdf",
+      "Открой пэ дэ эф файл report"
+    ],
+    [
+      "Symbols & written structure",
+      "Spoken punctuation",
+      "Punctuation in filenames",
+      "отпуск.docx",
+      "вордовский файл отпуск"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Standalone / context-dependent symbols",
+      "#1",
+      "номер один"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Standalone / context-dependent symbols",
+      "№1",
+      "номер один"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Standalone / context-dependent symbols",
+      "#",
+      "хэштег"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Standalone / context-dependent symbols",
+      "#",
+      "решетка"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Standalone / context-dependent symbols",
+      "π",
+      "пи"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Standalone / context-dependent symbols",
+      "∞",
+      "знак бесконечности"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Greek letters",
+      "Α Γ",
+      "Альфа Гамма"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Emoji",
+      "😊",
+      "Смайлик"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Emoji",
+      "😊",
+      "Эмодзи улыбающийся смайл"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      ">90%",
+      "больше чем девяносто процентов"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "< 5",
+      "меньше пяти"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "≤ 5",
+      "меньше или равно пяти"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "≥ 5",
+      "больше или равно пяти"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "± 5",
+      "плюс-минус пять"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "≈ 3.15",
+      "приблизительно три целых четырнадцать сотых"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "≈ 3.15",
+      "приерно три целых четырнадцать сотых"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "~20",
+      "около двадцати"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "*",
+      "звездочка"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "&",
+      "и"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "§ 5",
+      "параграф номер пять"
+    ],
+    [
+      "Symbols & written structure",
+      "Symbols",
+      "Symbol-modified quantities",
+      "§ 5",
+      "пятый параграф"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "г-н Петров",
+      "господин Петров"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "гр. Петров",
+      "гражданин Петров"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "гр-ка Петрова",
+      "гражданка Петрова"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "г-жа Петрова",
+      "госпожа Петрова"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "Под редакцией проф. И. И. Иванова",
+      "под редакцией профессора Ивана Ивановича Иванова"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "Глубокоуважаемый акад. Иванов!",
+      "Глубокоуважаемый академик Иванов!"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "Лекцию прочитает доц. И. И. Иванов.",
+      "Лекцию прочитает доцент Иван Иванович Иванов"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "Статья написана д. ф. н. И. И. Ивановой",
+      "Статья написана доктором филологических наук Анастасией Ивановной Ивановой"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "Консультацию проведет д. м. н. И. И. Иванов.",
+      "Консультацию проведет доктор медицинских наук Иван Иванович Иванов"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Person names",
+      "Разработку представил к. т. н. И. И. Иванов.",
+      "Разработку представил кандидат технических наук Иван Иванович Иванов."
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Books / film / art / music",
+      "The Great Gatsby",
+      "Великий Гетсби"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Books / film / art / music",
+      "The Catcher in the Rye",
+      "Над пропастью во ржи"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Books / film / art / music",
+      "Преступление и наказание",
+      "Преступление и наказание"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Books / film / art / music",
+      "Книга 1984 Джорджа Оруэлла",
+      "Книга Джорджа Оруэлла девятнадцать восемьдесят четыре"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Books / film / art / music",
+      "Хоббит, Дж. Р. Р. Толкин",
+      "Хоббит Толкина"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Books / film / art / music",
+      "451° по Фаренгейту",
+      "четыреста пятьдесят один градус по Фаренгейту"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "г. Саратов",
+      "город Саратов"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "гор. Саратов",
+      "город Саратов"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "дер. Гадюкино",
+      "деревня Гадюкино"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "д. Гадюкино",
+      "деревня Гадюкино"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "пос. Вершинино",
+      "поселок Вершинино"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "поселок гор. типа",
+      "поселок городского типа"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "пгт Котлы",
+      "поселок городского типа"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "с. Умилино",
+      "село Умилино"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "х. Верхний",
+      "хутор Верхний"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "ст-ца Кубанская",
+      "станица Кубанская"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "о-в Русский",
+      "остров Русский"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Geopolitical Entities",
+      "п-ов Кольский",
+      "полуостров Кольский"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "р. Волга",
+      "река Волга"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "оз. Байкал",
+      "озеро Байкал"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "Рыбинское водохр.",
+      "Рыбинское водохранилище"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "Финский зал.",
+      "Финский залив"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "пр-в Лонга",
+      "пролив Лонга"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "Звонкий руч.",
+      "Звонкий ручей"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "г. Эльбрус",
+      "гора Эльбрус"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Points of Interest",
+      "Уральский хр.",
+      "Уральский хребет"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Spelled-out names",
+      "И В А Н О В",
+      "И В А Н О В"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Events",
+      "ЧМ",
+      "Чемпионат мира"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Events",
+      "ЧЕ",
+      "Чемпионат Европы"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Events",
+      "КМ",
+      "Кубок мира"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Events",
+      "РПЛ",
+      "Российская премьер-лига"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Events",
+      "ВОВ",
+      "Великая Отечественная война"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Events",
+      "Премия «Золотой Граммофон»",
+      "Премия Золотой Граммофон"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Events",
+      "VK Fest",
+      "Вэ ка фэст"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Organizations",
+      "СК \"Спартак\"",
+      "Спортивный клуб Спартак"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Organizations",
+      "СК \"Спартак\"",
+      "Эс Ка Спартак"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Organizations",
+      "СК \"Спартак\"",
+      "Спартак"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "iPhone 16",
+      "айфон шестнадцать"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "iPhone 17",
+      "семнадцатый айфон"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Nike",
+      "найк"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "BMW",
+      "Бэ Эм Вэ"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "BMW",
+      "бэха"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Porsche",
+      "Порш"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Xiaomi",
+      "сяоми"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Xiaomi",
+      "Ксяоми"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Samsung",
+      "самсунг"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Mercedes-Benz",
+      "Мерседес бэнс"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Mercedes-Benz",
+      "мэрс"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Xerox",
+      "Ксерокс"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Levi's",
+      "Левис"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Levi's",
+      "Левайс"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "KFC",
+      "Ки Эф Си"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "IKEA",
+      "Икея"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Amazon",
+      "Амазон"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "ASUS",
+      "Асус"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Audi",
+      "ауди"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Dyson",
+      "дайсон"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Products and brands",
+      "Jaguar",
+      "Ягуар"
+    ],
+    [
+      "Names & lexical forms",
+      "Named entities",
+      "Medical and Legal",
+      "Гены BRCA1, BRCA2",
+      "гены Бэ Эр Се А один Бэ Эр Се А два"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "депт.",
+      "департамент"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "в/о",
+      "высшее образование"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "в/ч",
+      "военная часть"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ж/д вокзал",
+      "железнодорожный вокзал"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ж/д станция",
+      "железнодорожная станция"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "б/у",
+      "бэушный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "б/у",
+      "бывший в употреблении"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "б/у",
+      "бэу"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "б/п",
+      "бесплатный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "а/б",
+      "антибиотики"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "п/о",
+      "почтовое отделение"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ч/б",
+      "че бэ"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ч/б",
+      "черно-белое"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "тел.",
+      "телефон"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "см.",
+      "смортеть"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "стр.",
+      "страница"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "с.",
+      "страница"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гл.",
+      "глава"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "примеч.",
+      "примечание"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ред.",
+      "редактор"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ред.",
+      "редакция"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "и. о.",
+      "исполняющий обязанности"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "муж.",
+      "мужской"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "м.",
+      "мужской"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "жен.",
+      "женский"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ж.",
+      "женский"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гос.",
+      "государственный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гос-во",
+      "государство"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гр.",
+      "гражданка"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гр-ка",
+      "гражданка"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гр.",
+      "гражданин"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гр-н",
+      "гражданин"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "гр-не",
+      "граждане"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "заруб.",
+      "зарубежный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "изд-во",
+      "изд-во"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ин.",
+      "иностранный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "иностр.",
+      "иностранный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "ин-т",
+      "институт"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "инст.",
+      "институт"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "универ.",
+      "университет"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "мин.",
+      "минута"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "сек",
+      "секунда"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "мин.",
+      "минимальный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "миним.",
+      "минимальный"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "млн.",
+      "миллион"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "млрд.",
+      "миллиард"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "и т. д.",
+      "и так далее"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "и т. п.",
+      "и тому подобное"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "и др.",
+      "и другие"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "и пр.",
+      "и прочее"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "см.",
+      "смотри"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "сравн.",
+      "сравни"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "напр.",
+      "например"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "н-р.",
+      "например"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "в т. ч.",
+      "в том числе"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "т. е.",
+      "то есть"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "т. к.",
+      "так как"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "т. н.",
+      "так называемый"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "до н. э.",
+      "до нашей эры"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "н. э.",
+      "нашей эры"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "тыс.",
+      "тысяча"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "млн",
+      "миллион"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Abbreviations",
+      "млрд",
+      "миллиард"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ФБР",
+      "Ф Б Р"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ФБР",
+      "Федеральное бюро расследований"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ФСБ",
+      "Ф С Б"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ФСБ",
+      "Федеральная служба безопасности"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ФСО",
+      "Ф С О"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ФСО",
+      "Федеральная служба охраны"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "МВД",
+      "М В Д"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "МВД",
+      "Министерство внутренних дел"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "МИД",
+      "М И Д"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "МЧС",
+      "М Ч С"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "МЧС",
+      "Министерство чрезвычайных ситуаций"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ООН",
+      "О ОН (о он)"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ООН",
+      "Организация объединенных наций"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "РЖД",
+      "Р Ж Д"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "РЖД",
+      "Российские железные дороги"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ДНК",
+      "Д Н К"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ГИБДД",
+      "Ги Б Д Д"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ГИБДД",
+      "Государственная инспекция безопасности дорожного движения"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ДТП",
+      "Д Т П"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ДТП",
+      "Дорожно-транспортное происшествие"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "СНГ",
+      "С Н Г"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "СНГ",
+      "Содружество независимых государств"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "РФ",
+      "Российская Федерация"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "РФ",
+      "Р Ф (эр эф)"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "РБ",
+      "Республика Беларусь"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "РБ",
+      "Р Б (эр бэ)"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "Ф. И. О.",
+      "Фамилия Имя Отчество"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ф. и. о.",
+      "Фамилия Имя Отчество"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "Ф. И. О.",
+      "Ф И О"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ООО",
+      "общество с ограниченной ответственностью"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ООО",
+      "О О О"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ОАО",
+      "открытое акционерное общество"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ОАО",
+      "О А О"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ИП",
+      "индивидуальный предприниматель"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ИП",
+      "И П"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "АО",
+      "акционерное общество"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "АО",
+      "А О"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "НКО",
+      "некоммерческие организации"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "НКО",
+      "Н К О"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "МРТ",
+      "магнитно-резонансная томография"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "МРТ",
+      "М Р Т"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "УЗИ",
+      "ультразвуковое исследование"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "УЗИ",
+      "У З И"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ЭКГ",
+      "электрокардиограмма"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "ЭКГ",
+      "Э К Г"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "КТ",
+      "компьютерная томография"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Initialisms",
+      "КТ",
+      "К Т"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Acronyms",
+      "NASA",
+      "НАСА"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Acronyms",
+      "ВУЗ",
+      "вуз"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Acronyms",
+      "вуз",
+      "вуз"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Acronyms",
+      "МКАД",
+      "МКАД"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Acronyms",
+      "МКАД",
+      "Московская кольцевая автодорога"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Acronyms",
+      "ЗАГС",
+      "ЗАГС"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Acronyms",
+      "РИА Новости",
+      "РИА Новости"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Compound abbreviations",
+      "главбух",
+      "главный бухгалтер"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Compound abbreviations",
+      "госуслуги",
+      "Государственные услуги"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Compound abbreviations",
+      "продтовары",
+      "продовольственные товары"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Compound abbreviations",
+      "промтовары",
+      "промышленные товары"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "спс",
+      "спасибо"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "пжл",
+      "пожалуйста"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "ОМГ",
+      "О май год"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "ОМГ",
+      "О эм джи"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "ЛЧ",
+      "личка"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "ЛС",
+      "личные сообщения"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "ДР",
+      "День рождения"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "НГ",
+      "Новый год"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "ИМХО",
+      "по моему скромному мнению"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "КМК",
+      "как мне кажется"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "нзч",
+      "не за что"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "Ясн",
+      "ясно"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "МЧ",
+      "молодой человек"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "Тг",
+      "Телеграм"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "Телега",
+      "Телеграм"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "Инста",
+      "инстаграм"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "БМ",
+      "бывший муж"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "БФ",
+      "бойфренд"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Shorthand",
+      "ВК",
+      "Вконтакте"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Alphanumeric Slang",
+      "24/7",
+      "двадцать четыре на семь"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Alphanumeric Slang",
+      "+ 1",
+      "плюс один"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Alphanumeric Slang",
+      "100%",
+      "сто процентов"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Alphanumeric Slang",
+      "1в1",
+      "один в один"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Alphanumeric Slang",
+      "в этом кафе цена x2",
+      "в этом кафе цена икс два"
+    ],
+    [
+      "Names & lexical forms",
+      "Lexical forms",
+      "Alphanumeric Slang",
+      "0 вопросов",
+      "ноль вопросов"
+    ]
+  ]
+}

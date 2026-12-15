@@ -1,0 +1,151 @@
+/* Keep the original DOM, player, answer controls and submission behavior. */
+@media (min-width: 900px) {
+  div.max-w-6xl:has(section fieldset) {
+    max-width: 1680px !important;
+  }
+
+  div:has(> section > div > fieldset) {
+    position: relative !important;
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.15fr) minmax(360px, 0.85fr) !important;
+    gap: 24px !important;
+    align-items: start !important;
+    padding-bottom: 90px !important;
+  }
+
+  div:has(> section > div > fieldset) > div:first-child {
+    anchor-name: --babel-eval-source;
+    position: sticky !important;
+    top: 20px !important;
+    min-width: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  div:has(> section > div > fieldset) > section {
+    min-width: 0 !important;
+    margin-top: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Visually place the original action bar under the source, without reparenting React nodes. */
+  div:has(> section > div > fieldset) > section > div:last-child {
+    position: absolute !important;
+    position-anchor: --babel-eval-source;
+    top: calc(anchor(bottom) + 16px) !important;
+    left: anchor(left) !important;
+    width: anchor-size(width) !important;
+    box-sizing: border-box !important;
+    border: 1px solid !important;
+    border-color: inherit !important;
+    border-radius: 10px !important;
+    background: inherit !important;
+    flex-direction: row !important;
+    justify-content: flex-end !important;
+    gap: 16px !important;
+  }
+}
+
+/* Quiz Mode never moves or recreates the site's player or answer controls. */
+[data-bha-source-text] > span {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+
+[data-bha-source-text] > p,
+[data-bha-source-text] > div,
+[data-bha-source-text] > div p {
+  font-size: 22px !important;
+  line-height: 1.65 !important;
+}
+
+html[data-bha-active] fieldset[data-bha-questions] {
+  display: none !important;
+}
+
+html[data-bha-active] section > div:has(> fieldset[data-bha-questions]) {
+  display: none !important;
+}
+
+#babel-eval-panel {
+  padding: 20px;
+  color: inherit;
+  font: inherit;
+}
+
+#babel-eval-panel [hidden] { display: none !important; }
+#babel-eval-panel .bha-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+#babel-eval-panel button { cursor: pointer; font: inherit; }
+#babel-eval-panel button:disabled { cursor: default; opacity: .5; }
+#babel-eval-panel button:focus-visible { outline: 3px solid #fb923c; outline-offset: 3px; }
+#babel-eval-panel .bha-toggle,
+#babel-eval-panel .bha-semi,
+#babel-eval-panel .bha-auto,
+#babel-eval-panel .bha-settings {
+  padding: 10px 18px;
+  border: 1px solid #ea580c;
+  border-radius: 9px;
+  color: #c2410c;
+  background: #fff7ed;
+  font-weight: 700;
+}
+#babel-eval-panel .bha-toolbar button[aria-pressed="true"] { color: #fff; background: #ea580c; }
+#babel-eval-panel .bha-status { font-size: 13px; opacity: .75; }
+#babel-eval-panel .bha-content { margin-top: 24px; }
+#babel-eval-panel .bha-step { color: #c2410c; font-size: 13px; font-weight: 700; }
+#babel-eval-panel .bha-title { margin: 10px 0 12px; font-size: 24px; font-weight: 700; line-height: 1.3; }
+#babel-eval-panel .bha-english { margin: 0 0 16px; font-size: 14px; opacity: .65; line-height: 1.5; }
+#babel-eval-panel .bha-description { margin: 0; font-size: 16px; line-height: 1.65; }
+#babel-eval-panel .bha-options { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
+#babel-eval-panel .bha-options button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 10px;
+  border: 1px solid #d6d3d1;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font-size: 17px;
+  font-weight: 600;
+}
+#babel-eval-panel .bha-options button:hover { border-color: #ea580c; background: #ea580c12; }
+#babel-eval-panel .bha-options button[aria-pressed="true"] { border-color: #ea580c; background: #ea580c12; }
+#babel-eval-panel kbd { border: 1px solid #d6d3d1; border-radius: 5px; padding: 2px 7px; font-size: 14px; }
+#babel-eval-panel .bha-answers { margin-top: 20px; font-size: 13px; opacity: .65; white-space: pre-wrap; }
+#babel-eval-panel .bha-bottom { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 24px; font-size: 13px; }
+#babel-eval-panel .bha-bottom span { opacity: .6; }
+#babel-eval-panel .bha-replay,
+#babel-eval-panel .bha-previous { padding: 7px 10px; border: 1px solid #d6d3d1; border-radius: 7px; background: transparent; color: inherit; }
+#babel-eval-panel .bha-progress { margin-top: 22px; background: #ea580c1a; height: 6px; border-radius: 20px; overflow: hidden; }
+#babel-eval-panel .bha-progress > div { height: 100%; background: #ea580c; transition: width .1s linear; }
+#babel-eval-panel[data-phase="error"] .bha-title,
+#babel-eval-panel[data-phase="blocked"] .bha-title { color: #dc2626; }
+#babel-eval-panel.bha-floating {
+  position: fixed;
+  z-index: 9999;
+  top: 100px;
+  right: 24px;
+  max-width: 430px;
+  background: Canvas;
+  color: CanvasText;
+  border: 1px solid #d6d3d1;
+  border-radius: 12px;
+  box-shadow: 0 8px 40px #0001;
+}
+
+/* Preserve the native React action controls; only their visual order/alignment changes. */
+[data-be-actions] { display:flex !important; flex-direction:row !important; justify-content:flex-end !important; gap:12px !important; }
+[data-be-action="skip"] { order:1 !important; }
+[data-be-action="submit"] { order:2 !important; }
+#babel-eval-panel .bha-toolbar { gap:8px; }
+#babel-eval-panel .bha-settings { display:inline-flex; align-items:center; justify-content:center; padding:10px; }
+#babel-eval-panel .bha-status:empty { display:none; }
+#babel-eval-panel .bed-status { margin:16px 0 8px; font-size:14px; line-height:1.55; }
+#babel-eval-panel .bed-choices { padding-left:22px; font-size:13px; }
+#babel-eval-panel .bed-choices li { margin:8px 0; }
+#babel-eval-panel .bed-choices strong { margin-left:6px; }
+
+.be-confidence { display:inline-block; margin:4px 0 8px; padding:3px 8px; border-radius:6px; background:#edf3ff; color:#24427b; font-size:13px; font-weight:600; }
+.be-confidence[data-human="true"] { background:#fff1d6; color:#8a4300; }
+[data-be-human="true"] { outline:2px solid #e8a23a; outline-offset:5px; border-radius:6px; }

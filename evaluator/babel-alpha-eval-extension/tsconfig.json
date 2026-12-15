@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2024", "lib": ["DOM", "ES2024"], "module": "ESNext",
+    "moduleResolution": "Bundler", "strict": true, "skipLibCheck": true,
+    "noEmit": true, "allowJs": true, "checkJs": false,
+    "allowSyntheticDefaultImports": true, "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@huggingface/tokenizers": ["../../shared/babel-inference/node_modules/@huggingface/tokenizers"],
+      "@noble/hashes/*": ["../../shared/babel-inference/node_modules/@noble/hashes/*"]
+    },
+    "typeRoots": ["../../reviewer/review-interceptor-extension/node_modules/@types", "../../shared/babel-inference/node_modules/@types", "../../shared/babel-inference/node_modules/@webgpu"],
+    "types": ["chrome", "node", "types"]
+  },
+  "include": ["src/workspace.ts", "src/audio-install.ts", "src/model-install-worker.ts"]
+}
