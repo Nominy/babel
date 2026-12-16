@@ -32,9 +32,17 @@ Run from this directory. Enable Developer mode in `chrome://extensions`, then lo
 
 Helper and Gold `build` commands preserve the version and synchronize the unpacked folder; bump versions explicitly with `version:patch` when preparing a release. Reload extensions and refresh dashboard tabs after rebuilding. Review Grader requires Review Helper and the current backend. Configure user OpenRouter keys in extension settings for model requests.
 
+**[Alpha Eval](reviewer/review-interceptor-extension/README.md#alpha-eval-russian)** is part of Review Helper, not a separate extension. On the Russian Alpha Eval project, Quiz Mode works without a model. Open the task toolbar settings to opt into local D1 audio for Semi-Auto and Auto. Auto can submit confident answers; uncertain questions require manual review and Submit.
+
 ### Experimental on-device decision models
 
-These are separate unpacked builds, not the store builds. Review classification and grades are **previews**, not automatic feedback. Gold Initial Fill requires human approval. Do not install alongside another copy of the same product on the same dashboard. This replaces decision inference, not the Babel dashboard, project-document APIs, free-form writing, or every network feature.
+Review Helper includes optional local D1 in its ordinary builds. Choose **Local D1 preview** in options for on-device Magic Review, or use the local-only build below to disable hosted review. Review classification and grades are **previews**, not automatic feedback. Gold Initial Fill requires human approval. Do not install alongside another copy of the same product on the same dashboard. This replaces decision inference, not the Babel dashboard, project-document APIs, free-form writing, or every network feature.
+
+```powershell
+npm --prefix reviewer/review-interceptor-extension run build:offline
+```
+
+Load `reviewer/review-interceptor-extension/build/offline`. The workspace downloads and verifies the model in Chrome. Only Gold needs the following folder setup.
 
 From the parent checkout on Windows, after bootstrap:
 
@@ -48,11 +56,10 @@ Attach with `psmux attach -t babel-d1-install`. The installer pins and checks ei
 
 ```powershell
 $env:BABEL_D1_MODEL_DIR = "$run\1b702520237e41b5e9d8bbbb128c84e5becd0b19"
-npm --prefix reviewer/review-interceptor-extension run build:offline
 npm --prefix drafting/gold-drafting-extension run build:local-decisions
 ```
 
-Load `reviewer/review-interceptor-extension/build/offline` or `drafting/gold-drafting-extension/build/local-decisions`. Open **Extension options** in a tab, select `$env:BABEL_D1_MODEL_DIR` and leave the tab open. No local server or model API key is used. Each extension owns its own page; missing weights, a closed tab or a failed GPU run does not retry against the cloud. Gold alignment requires **Run on: This PC** and the installed ASR model.
+Load `drafting/gold-drafting-extension/build/local-decisions`. Open **Extension options** in a tab, select `$env:BABEL_D1_MODEL_DIR` and leave the tab open. No local server or model API key is used. Each extension owns its own page; missing weights, a closed tab or a failed GPU run does not retry against the cloud. Gold alignment requires **Run on: This PC** and the installed ASR model.
 
 Review uses the bundled default template catalog, rather than a mutable server catalog. For offline replay, select a local task JSON in the workspace (not a hosted Lab history ID). The full review guide is presented to D1. The [inference workspace](shared/babel-inference/README.md) documents the tiled kernel and its measured limitations.
 
